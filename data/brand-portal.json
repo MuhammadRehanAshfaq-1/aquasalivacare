@@ -1,0 +1,21 @@
+{
+  "newsletter": [
+    {
+      "id": "sub-1795363572232",
+      "email": "launch@oravel-test.example",
+      "subscribedAt": "2026-11-22T16:06:12.232Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "INQ-101",
+      "name": "Claire Mercer",
+      "email": "claire@oravel-test.example",
+      "inquiryType": "Retail Availability",
+      "sizePreference": "500 ml Standard",
+      "message": "Stockist inquiry from Seattle.",
+      "createdAt": "2026-11-22T16:06:11.531Z"
+    }
+  ],
+  "reviews": []
+}

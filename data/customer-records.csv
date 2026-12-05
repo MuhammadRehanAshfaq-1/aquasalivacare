@@ -1,0 +1,1 @@
+CustomerRecordID,Name,Email,Phone,Address,City,PostalCode,OrderIDs,TotalOrders,TotalSpentUSD,LastPaymentMethod,LastPaymentID,LastItems,ArchivedAt,UpdatedAt

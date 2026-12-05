@@ -1,0 +1,6 @@
+{
+  "name": "ORAVÉL — All-Rounder Mouthwash",
+  "description": "Flagship all-rounder mouthwash brand experience with interactive oral anatomy simulation, ingredient explorer, routine quiz, and oral health education hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,3 @@
+CREATE TABLE users(id SERIAL PRIMARY KEY,email TEXT,role TEXT);
+CREATE TABLE orders(id SERIAL PRIMARY KEY,user_id INT,status TEXT);
+CREATE TABLE tickets(id SERIAL PRIMARY KEY,user_id INT,status TEXT);

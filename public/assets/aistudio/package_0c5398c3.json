@@ -1,0 +1,1 @@
+{"name":"backend","dependencies":{"express":"latest","jsonwebtoken":"latest","bcrypt":"latest","multer":"latest"}}

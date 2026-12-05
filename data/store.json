@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "users": [
+    {
+      "id": 1,
+      "name": "Claire Bennett",
+      "email": "claire@aquasalivacare.com",
+      "role": "customer",
+      "phone": "+1 (415) 890-4120",
+      "address": "742 Evergreen Terrace, Apt 4B",
+      "city": "San Francisco",
+      "postalCode": "94107",
+      "emailAlerts": true,
+      "createdAt": "2026-10-04T09:15:00.000Z",
+      "passwordHash": "$2b$08$HPxjaJ/7phwmugRDAGwbG.S/S0z49i.3ktBxUPXVFlppMAE.Gfwei"
+    },
+    {
+      "id": 2,
+      "name": "Marcus Vance",
+      "email": "care@aquasalivacare.com",
+      "role": "support",
+      "phone": "+1 (415) 890-1002",
+      "address": "AquaSalivacare Customer Care Desk",
+      "city": "San Francisco",
+      "postalCode": "94103",
+      "emailAlerts": true,
+      "createdAt": "2026-09-12T08:00:00.000Z",
+      "passwordHash": "$2b$08$YVEjVByOq3GAB2iZWcjBlOk65vNT8oYC101B9RvzT/h9lEG1EJEmK"
+    },
+    {
+      "id": 3,
+      "name": "MUHAMMAD REHAN ASHFAQ",
+      "email": "ops@aquasalivacare.com",
+      "role": "admin",
+      "phone": "+1 (415) 890-9000",
+      "address": "AquaSalivacare Formulation & Operations HQ",
+      "city": "San Francisco",
+      "postalCode": "94103",
+      "emailAlerts": true,
+      "createdAt": "2026-09-01T08:00:00.000Z",
+      "passwordHash": "$2b$08$gETIGefhTteY/4oQAOJfPOTSDLCN7altyLgmI4TNxJUN5xG54Vwdy"
+    },
+    {
+      "id": 4,
+      "name": "Daniel Park",
+      "email": "dpark@pacificdental.org",
+      "role": "customer",
+      "phone": "+1 (206) 441-7782",
+      "address": "1208 Pine St, Suite 300",
+      "city": "Seattle",
+      "postalCode": "98101",
+      "emailAlerts": true,
+      "createdAt": "2026-10-19T16:40:00.000Z",
+      "passwordHash": "$2b$08$HPxjaJ/7phwmugRDAGwbG.S/S0z49i.3ktBxUPXVFlppMAE.Gfwei"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-aquasaliva-flagship",
+      "sku": "AQS-FLAG-500",
+      "name": "AquaSalivacare All-Rounder Oral Rinse",
+      "subtitle": "Balanced Complete Daily Oral Care · Standard 500 ml",
+      "category": "Daily Rinse",
+      "volume": "500 ml / 16.9 fl oz",
+      "price": 28,
+      "stock": 46,
+      "image": "/src/assets/images/aquasaliva_hero_bottle_1796450133778.jpg",
+      "keyActives": [
+        "Zinc Ion & Xylitol Complex",
+        "Plant-Derived Glycerin",
+        "0% Alcohol Botanical Base"
+      ],
+      "description": "Our signature AquaSalivacare all-rounder formulation designed for morning and evening 30-second swishing to support complete daily breath, hydration balance, gum comfort, and enamel harmony.",
+      "clinicalNote": "Alcohol-free · Neutral pH daily maintenance formula."
+    }
+  ],
+  "orders": [],
+  "archivedOrders": [],
+  "customerRecords": [],
+  "payments": [],
+  "tickets": [
+    {
+      "id": "TKT-301",
+      "userId": 1,
+      "customerName": "Claire Bennett",
+      "customerEmail": "claire@aquasalivacare.com",
+      "category": "Formula Reaction",
+      "subject": "Daily 30-second swishing schedule with orthodontic aligners",
+      "description": "Can I use AquaSalivacare right before reinserting clear aligners in the morning and evening?",
+      "priority": "MEDIUM",
+      "status": "OPEN",
+      "slaTargetLabel": "24h",
+      "slaDeadline": "2026-12-06T06:06:24.685Z",
+      "evidenceIds": [],
+      "replies": [],
+      "createdAt": "2026-12-05T06:06:24.685Z",
+      "updatedAt": "2026-12-05T06:06:24.685Z"
+    }
+  ],
+  "uploads": [],
+  "notifications": [],
+  "emailLogs": [],
+  "auditLogs": [
+    {
+      "id": "aud-1",
+      "actorEmail": "ops@aquasalivacare.com",
+      "actorRole": "admin",
+      "action": "SYSTEM_SEED_INIT",
+      "target": "DatabaseState",
+      "detail": "Initialized AquaSalivacare flagship catalog, cleared orders/payments cache, and enabled self-updating operational report files under MUHAMMAD REHAN ASHFAQ.",
+      "createdAt": "2026-12-05T06:06:24.685Z"
+    }
+  ],
+  "settings": {
+    "autoArchiveCustomers": false,
+    "lowStockMargin": 10
+  },
+  "adminPasscodeHash": "$2b$08$6iobUz3M7v.TJUwM5YqoZeyl6FlCAOUwkE/CckQ0pYR4Vn9nBXZnq"
+}

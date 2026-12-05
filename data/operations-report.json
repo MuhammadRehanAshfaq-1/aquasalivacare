@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-12-05T06:06:24.800Z",
+  "brand": "AquaSalivacare",
+  "adminName": "MUHAMMAD REHAN ASHFAQ",
+  "settings": {
+    "autoArchiveCustomers": false,
+    "lowStockMargin": 10
+  },
+  "summary": {
+    "complaintsCount": 1,
+    "openComplaintsCount": 1,
+    "activeOrdersCount": 0,
+    "archivedOrdersCount": 0,
+    "totalOrdersCount": 0,
+    "archivedCustomersCount": 0,
+    "paymentsCount": 0,
+    "totalPaymentsAmount": 0,
+    "inventorySkusCount": 1,
+    "totalUnitsInStock": 46,
+    "lowStockAlertsCount": 0
+  },
+  "complaints": [
+    {
+      "id": "TKT-301",
+      "userId": 1,
+      "customerName": "Claire Bennett",
+      "customerEmail": "claire@aquasalivacare.com",
+      "category": "Formula Reaction",
+      "subject": "Daily 30-second swishing schedule with orthodontic aligners",
+      "description": "Can I use AquaSalivacare right before reinserting clear aligners in the morning and evening?",
+      "priority": "MEDIUM",
+      "status": "OPEN",
+      "slaTargetLabel": "24h",
+      "slaDeadline": "2026-12-06T06:06:24.685Z",
+      "evidenceIds": [],
+      "replies": [],
+      "createdAt": "2026-12-05T06:06:24.685Z",
+      "updatedAt": "2026-12-05T06:06:24.685Z"
+    }
+  ],
+  "orders": {
+    "active": [],
+    "archived": []
+  },
+  "customerRecords": [],
+  "payments": [],
+  "inventory": [
+    {
+      "id": "prod-aquasaliva-flagship",
+      "sku": "AQS-FLAG-500",
+      "name": "AquaSalivacare All-Rounder Oral Rinse",
+      "subtitle": "Balanced Complete Daily Oral Care · Standard 500 ml",
+      "category": "Daily Rinse",
+      "volume": "500 ml / 16.9 fl oz",
+      "price": 28,
+      "stock": 46,
+      "image": "/src/assets/images/aquasaliva_hero_bottle_1796450133778.jpg",
+      "keyActives": [
+        "Zinc Ion & Xylitol Complex",
+        "Plant-Derived Glycerin",
+        "0% Alcohol Botanical Base"
+      ],
+      "description": "Our signature AquaSalivacare all-rounder formulation designed for morning and evening 30-second swishing to support complete daily breath, hydration balance, gum comfort, and enamel harmony.",
+      "clinicalNote": "Alcohol-free · Neutral pH daily maintenance formula.",
+      "lowStockMargin": 10,
+      "belowMargin": false
+    }
+  ],
+  "lowStockAlerts": []
+}
